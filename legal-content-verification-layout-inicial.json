@@ -1,0 +1,20 @@
+{
+  "scope": "Comparação histórica do redesenho inicial, anterior à inclusão Google Ads de 12/11/2026",
+  "results": {
+    "politica-de-privacidade": {
+      "legal_text_sha256": "1b500cca7158f38ca3e5a9213002af39ce8179d7e91bd31b1739f91410c5496a",
+      "unchanged": true,
+      "sections": 15
+    },
+    "termos-de-servico": {
+      "legal_text_sha256": "0435f726cb995441812f75dcb2ff65dc64d4c8bc2d4284377c00e9d84063c729",
+      "unchanged": true,
+      "sections": 13
+    },
+    "exclusao-de-dados": {
+      "legal_text_sha256": "dbff6bb4de566407e371e69ef85b3645ca48a110fd02a7a663b3b8b54e12d05f",
+      "unchanged": true,
+      "sections": 6
+    }
+  }
+}
